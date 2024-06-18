@@ -44,7 +44,7 @@ export class LayoutBuilder {
   public widgets = {};
   public on$: Subject<any> = new Subject();
   public out$: Subject<any> = new Subject();
-  public ready$: Subject<any> = new Subject();
+  public ready$: Subject<void> = new Subject();
   public dataSource: IDataSource;
   public eventHandler: IEventHandler;
   private widgetsDataSources: any;
